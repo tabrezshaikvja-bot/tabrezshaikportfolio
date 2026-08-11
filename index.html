@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tabrez Shaik — Freelance Retail & Sales Trainer. Classroom, virtual and field-based learning programs for retail and service teams.">
+<title>Tabrez Shaik | Retail & Sales Trainer</title>
+<style>
+:root{--ink:#12131a;--muted:#666975;--paper:#f7f5f1;--card:#fff;--line:#e7e2da;--accent:#b88a44;--dark:#171717;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{max-width:var(--max);margin:auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:20;background:rgba(247,245,241,.9);backdrop-filter:blur(14px);border-bottom:1px solid rgba(231,226,218,.8)}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--accent)}
+.navlinks{display:flex;gap:26px;font-size:14px;color:#454752}.navlinks a:hover{color:var(--accent)}
+.hero{padding:86px 0 70px;background:radial-gradient(circle at 80% 20%,#eadfcf 0,transparent 34%),var(--paper)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:12px;font-weight:800;color:var(--accent)}
+h1{font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-.045em;margin:18px 0 22px}h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:20px;color:#555864;max-width:650px}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:999px;font-weight:750;font-size:14px;border:1px solid var(--ink)}.btn.primary{background:var(--dark);color:#fff}.btn.secondary{border-color:var(--line);background:#fff}
+.hero-card{background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:0 25px 70px rgba(20,18,14,.10)}.hero-card img{width:100%;height:430px;object-fit:cover;display:block}.hero-caption{padding:20px 22px}.hero-caption strong{display:block;font-size:18px}.hero-caption small{color:var(--muted)}
+section{padding:82px 0}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:32px}.section-head h2{margin:0;font-size:38px;letter-spacing:-.035em}.section-head p{max-width:560px;color:var(--muted);margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden}.stat{background:#fff;padding:28px}.stat b{display:block;font-size:34px;letter-spacing:-.04em}.stat span{color:var(--muted);font-size:14px}
+.about{background:#fff}.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px}.quote{font-size:28px;line-height:1.25;font-weight:750;letter-spacing:-.02em}.about p{color:#5d606a}.pillrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.pill{padding:8px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;background:var(--paper)}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px}.service .num{font-size:12px;color:var(--accent);font-weight:800}.service h3{margin:12px 0 7px;font-size:20px}.service p{color:var(--muted);margin:0}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.photo{margin:0;background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--line)}.photo img{width:100%;height:270px;object-fit:cover;display:block}.photo figcaption{padding:13px 15px;font-weight:700;font-size:14px}.photo:nth-child(1){grid-column:span 7}.photo:nth-child(2){grid-column:span 5}.photo:nth-child(3){grid-column:span 5}.photo:nth-child(4){grid-column:span 7}.photo:nth-child(5){grid-column:span 12}.photo:nth-child(5) img{height:330px}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:22px;background:#fff;border:1px solid var(--line);border-radius:20px}.step b{font-size:13px;color:var(--accent)}.step h3{margin:8px 0}.step p{color:var(--muted);font-size:14px}
+.cta{background:var(--dark);color:#fff;border-radius:30px;padding:55px}.cta h2{font-size:42px;line-height:1.1;margin:0 0 12px;letter-spacing:-.04em}.cta p{color:#c9c9cc;max-width:680px}.cta .btn{border-color:#fff;background:#fff;color:#111;margin-top:14px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:25px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:750;color:#aaa}.field input,.field textarea{font:inherit;padding:12px 13px;border-radius:12px;border:1px solid #3b3b40;background:#222;color:#fff}.field textarea{min-height:120px;resize:vertical}.submit{cursor:pointer;border:0}
+footer{padding:35px 0;color:#777;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:850px){.navlinks{display:none}.hero{padding-top:55px}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-card img{height:330px}.stats{grid-template-columns:1fr 1fr}.services,.process{grid-template-columns:1fr 1fr}.photo:nth-child(n){grid-column:span 12}.photo img,.photo:nth-child(5) img{height:270px}.section-head{display:block}.section-head p{margin-top:12px}.cta{padding:35px 25px}}
+@media(max-width:520px){.wrap{padding:0 17px}section{padding:62px 0}.stats,.services,.process,form{grid-template-columns:1fr}.stat{padding:20px}.hero-grid{gap:30px}h1{font-size:46px}.lead{font-size:17px}.photo img,.photo:nth-child(5) img{height:220px}.cta h2{font-size:34px}.field.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap navin">
+  <a class="brand" href="#">TABREZ <span>SHAIK</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#programs">Programs</a><a href="#work">My Work</a><a href="#contact">Enquire</a></div>
+</div></nav>
+
+<header class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">Freelance Retail & Sales Trainer</div>
+    <h1>Training that moves from the <em>classroom</em> to the market.</h1>
+    <p class="lead">I design and facilitate practical learning experiences that help retail, sales and service teams communicate better, sell with confidence and apply learning on the job.</p>
+    <div class="buttons"><a class="btn primary" href="#contact">Book a Training</a><a class="btn secondary" href="#work">View My Work</a></div>
+  </div>
+  <div class="hero-card">
+    <img src="images/retail-training.jpg" alt="Tabrez facilitating a retail training session">
+    <div class="hero-caption"><strong>Facilitation • Engagement • Application</strong><small>Classroom, virtual and field-based learning</small></div>
+  </div>
+</div></header>
+
+<section><div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>300+</b><span>Classroom trainings</span></div>
+    <div class="stat"><b>250+</b><span>Virtual trainings</span></div>
+    <div class="stat"><b>12+ yrs</b><span>Learning & retail experience</span></div>
+    <div class="stat"><b>AP + TS</b><span>Regional training coverage</span></div>
+  </div>
+</div></section>
+
+<section id="about" class="about"><div class="wrap about-grid">
+  <div><div class="eyebrow">About</div><div class="quote">“Make learning practical, memorable and measurable.”</div></div>
+  <div>
+    <p>I am Tabrez Shaik, a freelance trainer focused on retail, sales, customer experience and after-sales service capability building.</p>
+    <p>My sessions combine facilitator-led learning, discussion, demonstrations, role plays, activities and real-world examples. Where required, training can be reinforced through market observation, audits and coaching so that learning translates into behaviour.</p>
+    <div class="pillrow"><span class="pill">Retail Training</span><span class="pill">Sales Capability</span><span class="pill">Soft Skills</span><span class="pill">Customer Experience</span><span class="pill">After-Sales Service</span><span class="pill">Field Coaching</span></div>
+  </div>
+</div></section>
+
+<section id="programs"><div class="wrap">
+  <div class="section-head"><h2>Training Programs</h2><p>Flexible modules for frontline teams, supervisors, sales professionals and service technicians.</p></div>
+  <div class="services">
+    <article class="service"><div class="num">01 / SALES</div><h3>Retail Sales Excellence</h3><p>Customer engagement, need discovery, product presentation, objection handling, upselling and closing.</p></article>
+    <article class="service"><div class="num">02 / SERVICE</div><h3>Customer & Service Skills</h3><p>Professional communication, empathy, ownership, complaint handling and service recovery.</p></article>
+    <article class="service"><div class="num">03 / SOFT SKILLS</div><h3>Workplace Effectiveness</h3><p>Communication, confidence, collaboration, listening, presentation and professional behaviour.</p></article>
+    <article class="service"><div class="num">04 / LEADERSHIP</div><h3>Team Capability</h3><p>Coaching conversations, feedback, team engagement and performance-oriented leadership habits.</p></article>
+    <article class="service"><div class="num">05 / PRODUCT</div><h3>Product & Demonstration</h3><p>Turning product knowledge into clear, customer-friendly demonstrations and compelling value stories.</p></article>
+    <article class="service"><div class="num">06 / FIELD</div><h3>Market Reinforcement</h3><p>Post-training observation, market audits and coaching to support application beyond the classroom.</p></article>
+  </div>
+</div></section>
+
+<section id="work" class="about"><div class="wrap">
+  <div class="section-head"><h2>My Work</h2><p>Real training moments from classroom facilitation, team learning, large-group sessions and virtual delivery.</p></div>
+  <div class="gallery">
+    <figure class="photo"><img src="images/retail-training.jpg" alt="Retail training session"><figcaption>Retail & product training</figcaption></figure>
+    <figure class="photo"><img src="images/classroom-facilitation.jpg" alt="Classroom facilitation"><figcaption>Interactive classroom facilitation</figcaption></figure>
+    <figure class="photo"><img src="images/team-learning.jpg" alt="Team learning session"><figcaption>Team learning & engagement</figcaption></figure>
+    <figure class="photo"><img src="images/large-group-training.jpg" alt="Large group training"><figcaption>Large-group capability building</figcaption></figure>
+    <figure class="photo"><img src="images/virtual-training.jpg" alt="Virtual training session"><figcaption>Virtual learning delivery</figcaption></figure>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="section-head"><h2>My Training Approach</h2><p>Every engagement can be tailored around business context, learner profile and expected outcomes.</p></div>
+  <div class="process">
+    <div class="step"><b>01</b><h3>Understand</h3><p>Clarify business needs, audience profile and performance gaps.</p></div>
+    <div class="step"><b>02</b><h3>Design</h3><p>Build a practical session around scenarios, activities and examples.</p></div>
+    <div class="step"><b>03</b><h3>Facilitate</h3><p>Create an engaging environment where participants practise, discuss and apply.</p></div>
+    <div class="step"><b>04</b><h3>Reinforce</h3><p>Support transfer through follow-up, observation, audits and coaching where needed.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="cta">
+  <div class="eyebrow">Start a conversation</div>
+  <h2>Have a team that needs to perform better?</h2>
+  <p>Tell me about your audience, location and training requirement. I’ll get back to you to discuss a suitable learning solution.</p>
+  <form name="training-enquiry" method="POST" data-netlify="true">
+    <input type="hidden" name="form-name" value="training-enquiry">
+    <div class="field"><label>NAME</label><input name="name" required placeholder="Your name"></div>
+    <div class="field"><label>COMPANY</label><input name="company" placeholder="Company / organisation"></div>
+    <div class="field"><label>EMAIL</label><input type="email" name="email" required placeholder="you@company.com"></div>
+    <div class="field"><label>PHONE</label><input name="phone" placeholder="+91 ..."></div>
+    <div class="field full"><label>TRAINING REQUIREMENT</label><textarea name="message" required placeholder="Tell me about the team, topic, location and preferred timeline"></textarea></div>
+    <div class="field full"><button class="btn submit" type="submit">Send Training Enquiry →</button></div>
+  </form>
+</div></div></section>
+
+<footer><div class="wrap foot"><span>© 2026 Tabrez Shaik. Freelance Retail & Sales Trainer.</span><span>Built for practical learning & business impact.</span></div></footer>
+</body></html>
